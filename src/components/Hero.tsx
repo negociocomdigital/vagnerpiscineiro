@@ -1,15 +1,15 @@
 import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
-import { Flame, ShieldCheck, MapPin, ChevronDown } from "lucide-react";
+import { Droplets, ShieldCheck, MapPin, ChevronDown } from "lucide-react";
 import { WHATSAPP } from "@/lib/contact";
-import heroImg from "@/assets/serralheria-hero.jpg.asset.json";
-import heroVideo from "@/assets/serralheria-fundo.mp4.asset.json";
+import heroImg from "@/assets/piscina-fundo-capa.jpg.asset.json";
+import heroVideo from "@/assets/piscina-fundo.mp4.asset.json";
 
 const highlights = [
-  { icon: Flame, title: "Tudo sob medida", text: "Cada peça feita para o seu espaço" },
-  { icon: ShieldCheck, title: "Acabamento caprichado", text: "Material de qualidade e solda bem feita" },
-  { icon: MapPin, title: "Valinhos e região", text: "Atendemos casas, comércios e empresas" },
+  { icon: Droplets, title: "Água cristalina", text: "pH, cloro e alcalinidade no ponto ideal" },
+  { icon: ShieldCheck, title: "Qualidade garantida", text: "Produtos de primeira linha e técnica profissional" },
+  { icon: MapPin, title: "Hortolândia e região", text: "Campinas, Vinhedo, Paulínia e cidades próximas" },
 ];
 
 export const Hero = () => {
@@ -60,17 +60,17 @@ export const Hero = () => {
       <div className="container relative z-10 px-4 mx-auto text-center">
         <span className="eyebrow mb-6 rounded-full border border-porto-white/25 bg-porto-black/75 backdrop-blur-md px-5 py-2.5 text-porto-white tracking-[0.2em]">★★★★★ Nota 5,0 no Google</span>
         <h1 className="mb-6 text-[2.4rem] leading-[1.05] md:text-6xl font-extrabold uppercase text-porto-white animate-fade-in">
-          Portões, grades e estruturas metálicas<br />
-          <span className="text-primary">em Valinhos</span>
+          Limpeza e manutenção de piscinas<br />
+          <span className="text-accent">em Hortolândia e região</span>
         </h1>
         <p className="mb-10 text-lg md:text-xl leading-relaxed text-porto-white/75 max-w-2xl mx-auto">
-          Serralheria completa: portões, grades, corrimãos, coberturas e estruturas metálicas feitas sob medida, com capricho e preço justo.
+          Transformamos sua piscina em um oásis cristalino: limpeza completa, tratamento da água e manutenção para casas e comércios.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button size="lg" className="hover-lift bg-gradient-primary hover:opacity-95 shadow-elegant rounded-full text-base px-8 py-6" asChild>
             <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
               <WhatsAppIcon className="mr-2 h-5 w-5" />
-              Solicite seu orçamento
+              Agende sua limpeza
             </a>
           </Button>
           <Button size="lg" variant="outline" className="rounded-full border border-porto-white/30 bg-porto-white/10 backdrop-blur-sm hover:bg-accent hover:text-porto-black text-porto-white text-base px-8 py-6" asChild>

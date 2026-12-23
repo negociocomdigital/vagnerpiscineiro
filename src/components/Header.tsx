@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoAsset from "@/assets/sergio-logo.png.asset.json";
+import logoAsset from "@/assets/vagner-emblema.png.asset.json";
 const logo = logoAsset.url;
 import { WHATSAPP } from "@/lib/contact";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
@@ -44,7 +44,11 @@ export const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-20 items-center justify-between gap-4">
           <a href="#" className="flex items-center gap-3 shrink-0">
-            <img src={logo} alt="Sérgio Serralheiro" className="h-16 w-auto" />
+            <img src={logo} alt="" className="h-12 w-12" />
+            <span className="flex flex-col leading-none">
+              <span className="font-display text-xl font-extrabold text-porto-white">Vagner</span>
+              <span className="mt-1 text-[0.65rem] font-semibold uppercase tracking-[0.28em] text-porto-gold">Piscineiro</span>
+            </span>
           </a>
 
           <nav className="hidden lg:flex items-center gap-8">

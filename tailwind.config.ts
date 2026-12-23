@@ -51,6 +51,7 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        star: "hsl(var(--star))",
         porto: {
           black: "hsl(var(--porto-black))",
           gold: "hsl(var(--porto-gold))",

@@ -9,48 +9,51 @@ All colors MUST be HSL.
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 0 0% 15%;
+    --foreground: 204 45% 14%;
 
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 15%;
+    --card-foreground: 204 45% 14%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 15%;
+    --popover-foreground: 204 45% 14%;
 
-    /* Cores exatas do logo: vermelho #D80D1F, amarelo #FCB908 */
-    --primary: 6 78% 46%;
+    /* Cores do logo: azul forte do nome e azul claro do emblema */
+    --primary: 199 92% 36%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 0% 98%;
-    --secondary-foreground: 0 0% 15%;
+    --secondary: 199 60% 97%;
+    --secondary-foreground: 204 45% 14%;
 
-    --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 45%;
+    --muted: 199 40% 95%;
+    --muted-foreground: 204 15% 40%;
 
-    --accent: 42 88% 52%;
-    --accent-foreground: 0 0% 0%;
+    --accent: 193 92% 69%;
+    --accent-foreground: 204 75% 10%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 92%;
-    --input: 0 0% 92%;
-    --ring: 6 78% 46%;
+    --border: 199 30% 90%;
+    --input: 199 30% 90%;
+    --ring: 199 92% 36%;
 
     --radius: 0.75rem;
 
-    /* Cores do logo: preto puro, amarelo do caminhão e branco da escrita */
-    --porto-black: 0 0% 0%;
-    --porto-gold: 42 88% 52%;
+    /* Amarelo das estrelas de avaliação */
+    --star: 42 95% 55%;
+
+    /* Azul bem escuro para fundos, azul claro do emblema e branco */
+    --porto-black: 204 75% 10%;
+    --porto-gold: 193 92% 69%;
     --porto-white: 0 0% 100%;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(6 78% 48%) 0%, hsl(2 75% 38%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(197 92% 42%) 0%, hsl(204 90% 30%) 100%);
     --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(0 0% 98%) 100%);
-    --gradient-brand: linear-gradient(90deg, hsl(6 78% 46%) 0%, hsl(42 88% 52%) 50%, hsl(6 78% 46%) 100%);
+    --gradient-brand: linear-gradient(90deg, hsl(199 92% 36%) 0%, hsl(193 92% 69%) 50%, hsl(199 92% 36%) 100%);
     
     /* Shadows */
-    --shadow-elegant: 0 18px 45px -22px hsl(358 87% 30% / 0.28);
+    --shadow-elegant: 0 18px 45px -22px hsl(200 90% 28% / 0.28);
     --shadow-soft: 0 1px 2px hsl(0 0% 0% / 0.04), 0 8px 24px -16px hsl(0 0% 0% / 0.12);
     --shadow-card: 0 1px 0 hsl(0 0% 100% / 0.6) inset, 0 1px 3px hsl(0 0% 0% / 0.05);
     
@@ -77,7 +80,7 @@ All colors MUST be HSL.
     --popover: 0 0% 12%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 6 78% 46%;
+    --primary: 199 92% 36%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 0 0% 15%;
@@ -86,24 +89,24 @@ All colors MUST be HSL.
     --muted: 0 0% 15%;
     --muted-foreground: 0 0% 65%;
 
-    --accent: 42 88% 52%;
-    --accent-foreground: 0 0% 0%;
+    --accent: 193 92% 69%;
+    --accent-foreground: 204 75% 10%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
 
     --border: 0 0% 20%;
     --input: 0 0% 20%;
-    --ring: 6 78% 46%;
+    --ring: 199 92% 36%;
     
-    --porto-black: 0 0% 0%;
-    --porto-gold: 42 88% 52%;
+    --porto-black: 204 75% 10%;
+    --porto-gold: 193 92% 69%;
     --porto-white: 0 0% 100%;
 
-    --gradient-primary: linear-gradient(135deg, hsl(6 78% 48%) 0%, hsl(2 75% 38%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(197 92% 42%) 0%, hsl(204 90% 30%) 100%);
     --gradient-subtle: linear-gradient(180deg, hsl(0 0% 10%) 0%, hsl(0 0% 12%) 100%);
-    --gradient-brand: linear-gradient(90deg, hsl(6 78% 46%) 0%, hsl(42 88% 52%) 50%, hsl(6 78% 46%) 100%);
-    --shadow-elegant: 0 18px 45px -22px hsl(358 87% 48% / 0.35);
+    --gradient-brand: linear-gradient(90deg, hsl(199 92% 36%) 0%, hsl(193 92% 69%) 50%, hsl(199 92% 36%) 100%);
+    --shadow-elegant: 0 18px 45px -22px hsl(200 90% 45% / 0.35);
     --shadow-soft: 0 1px 2px hsl(0 0% 0% / 0.4), 0 8px 24px -16px hsl(0 0% 0% / 0.5);
     --shadow-card: 0 1px 0 hsl(0 0% 100% / 0.05) inset, 0 1px 3px hsl(0 0% 0% / 0.4);
     

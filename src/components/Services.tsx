@@ -1,26 +1,26 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import portao from "@/assets/serralheria-portao.jpg.asset.json";
-import grades from "@/assets/serralheria-grades.jpg.asset.json";
-import estrutura from "@/assets/serralheria-estrutura.jpg.asset.json";
+import limpeza from "@/assets/piscina-limpeza.jpg.asset.json";
+import tratamento from "@/assets/piscina-tratamento.jpg.asset.json";
+import manutencao from "@/assets/piscina-manutencao.jpg.asset.json";
 
 const services = [
   {
-    title: "Portões",
-    image: portao.url,
-    description: "Portões de correr, basculantes e de abrir, feitos sob medida.",
-    items: ["Portão de correr e basculante", "Portão social", "Automatização", "Conserto e reforma"],
+    title: "Limpeza Completa",
+    image: limpeza.url,
+    description: "Limpeza profunda de paredes, fundo e bordas para uma piscina impecável.",
+    items: ["Aspiração do fundo", "Escovação das paredes", "Limpeza da linha d'água", "Limpeza das bordas"],
   },
   {
-    title: "Grades e Corrimãos",
-    image: grades.url,
-    description: "Mais segurança e beleza para sua casa ou comércio.",
-    items: ["Grades de janela e porta", "Corrimãos e guarda-corpos", "Escadas de ferro", "Pintura e acabamento"],
+    title: "Tratamento da Água",
+    image: tratamento.url,
+    description: "pH, cloro e alcalinidade no ponto certo para uma água cristalina e segura.",
+    items: ["Teste de pH", "Aplicação de cloro", "Correção de alcalinidade", "Recuperação de água verde ou turva"],
   },
   {
-    title: "Estruturas Metálicas",
-    image: estrutura.url,
-    description: "Estruturas firmes para coberturas, garagens e mezaninos.",
-    items: ["Coberturas e telhados", "Garagens e toldos", "Mezaninos", "Solda em geral"],
+    title: "Manutenção Preventiva",
+    image: manutencao.url,
+    description: "Cuidado com os equipamentos para evitar problemas e gastos no futuro.",
+    items: ["Limpeza de filtros", "Verificação de bombas", "Inspeção geral", "Manutenção regular"],
   },
 ];
 
@@ -30,10 +30,10 @@ export const Services = () => (
       <div className="max-w-2xl mb-14">
         <span className="eyebrow mb-4">Nossos serviços</span>
         <h2 className="text-3xl md:text-[2.75rem] md:leading-[1.1] font-extrabold uppercase mb-4">
-          Serralheria completa <span className="text-primary">sob medida</span>
+          Sua piscina sempre <span className="text-primary">perfeita</span>
         </h2>
         <p className="text-lg text-muted-foreground">
-          Do projeto à instalação, com material de qualidade e acabamento caprichado.
+          Soluções completas de limpeza, tratamento e manutenção para casas e comércios.
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

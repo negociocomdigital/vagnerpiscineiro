@@ -1,12 +1,12 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "Quais regiões vocês atendem?", a: "Valinhos e toda a região, como Vinhedo, Campinas e cidades próximas. Chame no WhatsApp e informe o endereço." },
-  { q: "Vocês fazem portão sob medida?", a: "Sim. Portões de correr, basculantes, de abrir e sociais, todos sob medida para o seu espaço." },
-  { q: "Quais serviços vocês fazem?", a: "Portões, grades, corrimãos, guarda-corpos, escadas, coberturas, estruturas metálicas, solda e consertos em geral." },
-  { q: "Vocês fazem conserto?", a: "Sim. Consertamos portões, grades e qualquer peça de ferro, além de solda e pintura." },
-  { q: "Qual o horário de atendimento?", a: "Segunda a sexta das 8h às 17h." },
-  { q: "Onde vocês ficam?", a: "R. Marcílio Aníbal, 258 – Parque dos Cocais, Valinhos/SP." },
+  { q: "Quais regiões vocês atendem?", a: "Hortolândia, Campinas, Vinhedo, Paulínia e cidades próximas. Chame no WhatsApp e informe o endereço." },
+  { q: "Minha piscina está verde ou turva. Tem solução?", a: "Tem sim. Fazemos a recuperação da água e deixamos a piscina cristalina e pronta para o mergulho." },
+  { q: "O que está incluso na limpeza?", a: "Aspiração do fundo, escovação das paredes, limpeza das bordas e da linha d'água, além do ajuste de pH, cloro e alcalinidade." },
+  { q: "Vocês atendem casas e comércios?", a: "Sim. Cuidamos de piscinas residenciais e comerciais." },
+  { q: "Qual o horário de atendimento?", a: "Segunda a sábado, das 7h às 18h." },
+  { q: "Como faço para agendar?", a: "É só chamar no WhatsApp (19) 99275-5698. Respondemos em até 24 horas." },
 ];
 
 export const FAQ = () => (
